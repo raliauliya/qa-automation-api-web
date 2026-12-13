@@ -1,0 +1,13 @@
+{
+  "loginCredentials": {
+    "email": "eco@gmail.com",
+    "password": "Test123!@"
+  },
+  "validStudent": {
+    "nama": "Putri Auliya",
+    "kelas": "XII-IPA-1",
+    "jurusan": "IPA",
+    "email": "putri.siswa@example.com",
+    "alamat": "Bekasi"
+  }
+}

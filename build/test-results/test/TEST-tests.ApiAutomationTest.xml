@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="tests.ApiAutomationTest" tests="6" skipped="0" failures="5" errors="0" timestamp="2026-12-13T15:15:26.951Z" hostname="LAPTOP-JOVQCHHS" time="3.884">
+  <properties/>
+  <testcase name="TC01 - [Positive] Register &amp; Login User" classname="tests.ApiAutomationTest" time="1.568">
+    <failure message="org.opentest4j.AssertionFailedError: Login gagal: {&quot;success&quot;:false,&quot;error&quot;:&quot;Email atau password salah&quot;} ==&gt; expected: &lt;200&gt; but was: &lt;401&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: Login gagal: {&quot;success&quot;:false,&quot;error&quot;:&quot;Email atau password salah&quot;} ==&gt; expected: &lt;200&gt; but was: &lt;401&gt;
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+	at tests.ApiAutomationTest.testRegisterAndLogin(ApiAutomationTest.java:71)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+</failure>
+  </testcase>
+  <testcase name="TC02 - [Positive] Get All Siswa" classname="tests.ApiAutomationTest" time="0.316">
+    <failure message="org.opentest4j.AssertionFailedError: Status code harus 200 OK ==&gt; expected: &lt;200&gt; but was: &lt;401&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: Status code harus 200 OK ==&gt; expected: &lt;200&gt; but was: &lt;401&gt;
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+	at tests.ApiAutomationTest.testGetAllSiswa(ApiAutomationTest.java:101)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+</failure>
+  </testcase>
+  <testcase name="TC03 - [Positive] Create New Siswa" classname="tests.ApiAutomationTest" time="0.32">
+    <failure message="org.opentest4j.AssertionFailedError: Status code harus 200 atau 201 ==&gt; expected: &lt;true&gt; but was: &lt;false&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: Status code harus 200 atau 201 ==&gt; expected: &lt;true&gt; but was: &lt;false&gt;
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:214)
+	at tests.ApiAutomationTest.testCreateSiswa(ApiAutomationTest.java:130)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+</failure>
+  </testcase>
+  <testcase name="TC04 - [Positive] Get Siswa by ID" classname="tests.ApiAutomationTest" time="0.316">
+    <failure message="org.opentest4j.AssertionFailedError: Status code harus 200 OK ==&gt; expected: &lt;200&gt; but was: &lt;401&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: Status code harus 200 OK ==&gt; expected: &lt;200&gt; but was: &lt;401&gt;
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+	at tests.ApiAutomationTest.testGetSiswaById(ApiAutomationTest.java:157)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+</failure>
+  </testcase>
+  <testcase name="TC05 - [Positive] Delete Siswa by ID" classname="tests.ApiAutomationTest" time="0.309">
+    <failure message="org.opentest4j.AssertionFailedError: Status code harus 200 OK ==&gt; expected: &lt;200&gt; but was: &lt;401&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: Status code harus 200 OK ==&gt; expected: &lt;200&gt; but was: &lt;401&gt;
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+	at tests.ApiAutomationTest.testDeleteSiswa(ApiAutomationTest.java:180)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+</failure>
+  </testcase>
+  <testcase name="TC06 - [Negative] Get Siswa Without Bearer Token" classname="tests.ApiAutomationTest" time="0.348"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
