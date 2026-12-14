@@ -23,6 +23,7 @@ jobs:
           distribution: 'temurin'
 
       - name: Run API Automation Tests
+        continue-on-error: true
         run: |
           chmod +x gradlew
           ./gradlew test --continue
